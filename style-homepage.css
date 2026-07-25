@@ -274,13 +274,13 @@ h2.slogan {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-weight: 300;
+  font-weight: 500;
   font-size: 19px;
   padding: 0;
   margin: 0;
 }
 .link1 a:hover {
-  font-weight: bolder;
+  font-weight: 1000;
 }
 .arrow {
   width: 13px;
@@ -392,8 +392,9 @@ h2.slogan {
 .scroll-item:nth-child(3) img,
 .scroll-item:nth-child(7) img {
   height: 229px;
-  width: 110px;
+  width: 100px;
   padding-bottom: 30px;
+  transform: rotate(1deg);
 }
 .scroll-item:nth-child(4) img,
 .scroll-item:nth-child(8) img {
@@ -401,6 +402,7 @@ h2.slogan {
   width: 170px;
   padding-bottom: 30px;
   margin-top: 9px;
+  transform: rotate(-1.5deg);
 }
 .scroll-button {
   position: absolute;
@@ -944,14 +946,21 @@ hr.shif {
   font-size: 20px;
   margin-top: 25px;
 }
-.item2 .majtas1 img {
-  width: 90px;
+.item1.item2 .majtas1 img {
+  width: 95px;
   height: 180px;
   margin-top: 0px;
+  transform: rotate(0.5deg);
 }
-.majtas1 img {
+.item1 .majtas1 img {
   width: 150px;
   margin-top: 0px;
+}
+.item3 .majtas1 img {
+  width: 150px;
+  height: 170px;
+  margin-top: 0px;
+  transform: rotate(-1.5deg);
 }
 .majtas1 .price {
   font-size: 20px;
