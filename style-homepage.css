@@ -954,9 +954,9 @@ hr.shif {
   transform: rotate(0.5deg);
 }
 .item1 .majtas1 img {
-  width: 100px;
-  height: 170px;
-  margin-top: 0px;
+  width: 98px;
+  height: 160px;
+  margin-top: 10px;
 }
 .item3 .majtas1 img {
   width: 130px;
@@ -1218,6 +1218,9 @@ hr.shif {
     text-align: center;
     width: 75%;
     padding: 20px 40px;
+  }
+  .h5bosh {
+    display: none;
   }
   .djathtas1 ul {
     padding-left: 10px;
